@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "instagram-agent-skill",
+  "description": "The Instagram agent skill pack for Claude",
+  "owner": {
+    "name": "Jake Schincariol",
+    "url": "https://opusjake.ai"
+  },
+  "plugins": [
+    {
+      "name": "instagram-agent",
+      "description": "Sixteen Claude skills for Tamil Instagram creators: topic finder, primary-source research, storytelling check, a scored hook panel with psychology frameworks, a viral research skill, a caption linter and a humanizer.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/Jakeschincariol/instagram-agent-skill"
+    }
+  ]
+}

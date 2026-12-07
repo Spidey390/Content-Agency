@@ -1,0 +1,703 @@
+{
+  "version": "1.0",
+  "note": "26 hook formulas for Reels. A Reel has two hooks that fire at the same time and they are not the same sentence: the first thing you say, and the first thing on screen. The spoken hook has about two seconds. The on-screen hook has about one, because it is read before it is heard. Every formula here carries a template, a filled example, the on-screen version, what it is for, and the way it usually gets ruined. Each formula also carries a `match` regex, so the same vocabulary can name a hook found in the wild and not only write a new one. Walk them in `classify_order`, which is most specific first, case-insensitive.",
+  "rules": [
+    "Write the spoken line and the on-screen line separately. On screen is the shorter, blunter one, six words or fewer, no punctuation it does not need.",
+    "No setup. The video starts at the sentence you would normally reach at second six.",
+    "Say the number. 'A lot' is not a number and neither is 'so much time'.",
+    "The first frame is a hook too. A static talking head at 0:00 with no motion and no text is three hooks wasted.",
+    "If the hook would work for anyone else in your niche, it is not your hook. Put the thing only you can say in it.",
+    "A hook promises something. Deliver it before the halfway mark or the retention you bought gets handed back."
+  ],
+  "hooks": [
+    {
+      "id": 1,
+      "name": "Cost Confession",
+      "template": "{Specific amount} is what {one mistake} cost me.",
+      "example": "$18,000 is what one missing clause cost me.",
+      "on_screen": "$18,000 MISTAKE",
+      "best_for": "Trust, fast. People finish the videos where you are the one who looks bad.",
+      "trap": "A fake cost. 'It cost me my peace of mind' is not a number and everybody can hear that.",
+      "match": "\\$\\s?\\d[\\d,]*\\s+(?:is|was) what\\b|\\bcost (?:me|us|him|her|them)\\b|\\blost\\b[^.!?]{0,20}\\$\\s?\\d",
+      "psychology": "loss",
+      "ta": {
+        "template": "{குறிப்பிட்ட தொகை} ஆச்சு — {ஒரே தப்பு} எனக்கு.",
+        "example": "பதினெட்டாயிரம் ரூபா ஆச்சு — ஒரே ஒரு clause தப்பா எழுதினதுக்கு.",
+        "on_screen": "₹18,000 தப்பு",
+        "best_for": "விரைவான நம்பிக்கை. நீங்கதான் கெட்டவங்கன்னு தெரியற reels முடியறது.",
+        "trap": "போலி விலை. 'மன அமைதி போச்சு' என்பது எண் அல்ல."
+      },
+      "tanglish": {
+        "example": "Oru clause miss pannadhunaala ₹18,000 poachu.",
+        "on_screen": "₹18,000 NASHTAM"
+      },
+      "match_ta": "\\b(cost|lost|waste)\\b[^.!?]{0,40}(\\u20b9|\\$|rs|rupa)|\\u0b86\\u0baf\\u0bbf\\u0bb1\\u0ba4\\u0bc1|(\\u0b8e\\u0ba9\\u0b95\\u0bcd\\u0b95\\u0bc1|\\u0b8e\\u0ba9\\u0b95\\u0bcd\\u0b95\\u0bbf)\\s+(\\u0b9a\\u0bc6\\u0baf\\u0bcd\\u0baf|cost)|\\u0b9a\\u0bca\\u0ba4\\u0bcd\\u0ba4\\u0baa\\u0bcd\\u0baa \\u0ba4\\u0b95\\u0bc1\\u0bae\\u0bcd|ரூபா\\s+(?:ஆச்சு|போச்சு)|₹\\s?[\\d,]+[^.!?]{0,20}(?:ஆச்சு|போச்சு|நஷ்டம்)",
+      "match_tanglish": "₹\\s?[\\d,]+\\w*[^.!?]{0,20}\\b(?:poachu|pochu|aachu|nashtam|loss)\\b|\\b(?:poachu|pochu)\\b[^.!?]{0,30}₹"
+    },
+    {
+      "id": 2,
+      "name": "Negative Command",
+      "template": "Stop {common action}. Do {alternative} instead.",
+      "example": "Stop posting three times a day. Post twice and reply to every comment for an hour.",
+      "on_screen": "STOP POSTING DAILY",
+      "best_for": "Saves and arguments. The imperative gets attention that a statement does not.",
+      "trap": "Telling people to stop doing something nobody does. The habit has to be one the viewer recognises in themselves.",
+      "match": "^\\s*(?:stop|quit|never|don'?t|dont|please)\\b[^.!?]{0,30}\\b(?:do|be|make|buy|use|start|say|post|send|take|charge)?\\b|\\b(?:do not|don'?t|dont|never) (?:do|be|make|buy|use|start|say|post|take)\\b|\\bquit your\\b",
+      "psychology": "loss",
+      "ta": {
+        "template": "{பொதுவான செயலை} நிறுத்துங்க. அதுக்கு பதிலா {மாற்று}.",
+        "example": "டெய்லி post பண்றத நிறுத்துங்க. வாரம் ரெண்டு post பண்ணி ஒவ்வொரு comment-க்கும் ஒரு மணி நேரம் பதில் எழுதுங்க.",
+        "on_screen": "டெய்லி POST நிறுத்து",
+        "best_for": "Saves and arguments. உத்தரவு வடிவம் கவனத்தை இழுக்கும்.",
+        "trap": "யாரும் செய்யாத ஒரு பழக்கத்தை நிறுத்தச் சொல்வது."
+      },
+      "tanglish": {
+        "example": "Daily post pannradha niruthunga. Vaaram rendu post pannittu, ovvoru comment ku reply pannunga.",
+        "on_screen": "DAILY POST NIRUTHUNGA"
+      },
+      "match_ta": "^(\\u0ba8\\u0bbf\\u0bb1\\u0bc1\\u0ba4\\u0bcd\\u0ba4\\u0bc1\\u0b99\\u0bcd\\u0b95|stop|quit)\\b|நிறுத்துங்க|நிறுத்து(?:\\s|$)",
+      "match_tanglish": "\\b(?:niruthunga|nirutthunga|niruthu)\\b"
+    },
+    {
+      "id": 3,
+      "name": "Nobody Tells You",
+      "template": "Nobody tells you that {uncomfortable truth about the thing they want}.",
+      "example": "Nobody tells you that your first 30 reels are supposed to flop.",
+      "on_screen": "YOUR FIRST 30 WILL FLOP",
+      "best_for": "New audiences. It positions you as the person who says the quiet part.",
+      "trap": "Picking a truth everybody already says. If the comments are agreeing before you finish, it was not a secret.",
+      "match": "\\b(?:nobody|no one|nobody ever)\\s+(?:ever\\s+)?(?:tells|told|talks|talked|says|said|mentions|teaches)\\b|\\bwhat (?:nobody|no one) (?:tells|says)\\b",
+      "psychology": "curiosity",
+      "ta": {
+        "template": "யாரும் சொல்ல மாட்டாங்க — {அவங்க விரும்பறதுபத்தி உண்மை}.",
+        "example": "யாரும் சொல்ல மாட்டாங்க — உங்க முதல் 30 reels எல்லாம் flop ஆகணும்னு.",
+        "on_screen": "முதல் 30 FLOP ஆகும்",
+        "best_for": "புதிய பார்வையாளர்கள். அமைதியா சொல்லப்படாத உண்மையை சொல்றவங்கன்னு நிலைநிறுத்தும்.",
+        "trap": "எல்லாரும் சொல்ற உண்மையை தேர்வு செய்வது."
+      },
+      "tanglish": {
+        "example": "Yaarum sollala, unga first 30 reels flop aagum nu.",
+        "on_screen": "FIRST 30 FLOP AAGUM"
+      },
+      "match_ta": "\\u0baf\\u0bbe\\u0bb0\\u0bc1\\u0bae\\u0bcd?\\s+\\u0b9a\\u0bca\\u0bb2\\u0bcd\\u0bb2 \\u0bae\\u0bbe\\u0b9f\\u0bcd\\u0b9f\\u0bbe\\u0b99\\u0bcd\\u0b95|nobody tells you|\\u0b8f\\u0ba9\\u0bcd\\u0ba9\\u0bb5\\u0bb0\\u0bc1\\u0bae\\u0bcd \\u0b9a\\u0bca\\u0bb2\\u0bcd\\u0bb2\\u0bb2",
+      "match_tanglish": "\\byaarum\\s+(?:solla\\s?maattanga|sollala|sollamaattanga)\\b"
+    },
+    {
+      "id": 4,
+      "name": "The Replacement",
+      "template": "{This thing} replaced {expensive thing} for {price}.",
+      "example": "This $12 tool replaced the editor I was paying $2,000 a month.",
+      "on_screen": "$2,000 -> $12",
+      "best_for": "Demos and tool videos. The price gap does the work.",
+      "trap": "Overstating the replacement. If it replaced 60% of the job, say 60%, or the comments will say it for you.",
+      "match": "\\breplaced?\\b[^.!?]*\\$\\s?\\d|\\$\\s?\\d[^.!?]*\\breplaced?\\b|\\binstead of (?:paying|hiring)\\b",
+      "psychology": "interrupt",
+      "ta": {
+        "template": "{இது} வந்து {விலையுயர்ந்தது}-அ மாத்திடுச்சு, விலை {குறைந்தது}.",
+        "example": "இந்த ₹900 tool, மாசம் ₹20,000 குடுக்கற editor-அ மாத்திடுச்சு.",
+        "on_screen": "₹20,000 -> ₹900",
+        "best_for": "Demos and tool videos. விலை வித்தியாசமே வேலை செய்யும்.",
+        "trap": "மிகைப்படுத்துவது. 60% வேலைதான் மாத்திச்சுன்னா 60%ன்னு சொல்லுங்க."
+      },
+      "tanglish": {
+        "example": "Indha ₹900 tool, maasam ₹20,000 kudukkura editor ah replace pannidichu.",
+        "on_screen": "₹20,000 -> ₹900"
+      },
+      "match_ta": "\\breplaced?\\b|(\\u0bae\\u0bbe\\u0bb1\\u0bcd\\u0bb1\\u0bbf|marri|maathi)\\w*\\s*(\\u0b85\\u0bb5\\u0bb0|editor|tool)|மாத்திடுச்சு|replace\\s+பண்ணிடுச்சு",
+      "match_tanglish": "\\b(?:replace\\s+pannidichu|maathidichu|maathiduchu)\\b"
+    },
+    {
+      "id": 5,
+      "name": "Time Collapse",
+      "template": "This used to take me {long time}. It now takes {short time}.",
+      "example": "Proposals used to take me five hours. They take twenty minutes now.",
+      "on_screen": "5 HOURS -> 20 MIN",
+      "best_for": "Process videos where the payoff is speed. Reads instantly on screen.",
+      "trap": "A ratio nobody believes. 40 hours to 4 seconds gets treated as a lie even when it is true.",
+      "match": "\\bused to take\\b|\\bnow (?:it )?(?:only )?takes?\\b|\\btakes? (?:me )?\\d+\\s*(?:sec|second|min|minute|hour|hr)",
+      "psychology": "curiosity",
+      "ta": {
+        "template": "முன்னாடி {நீண்ட நேரம்} ஆகும். இப்போ {குறைந்த நேரம்}.",
+        "example": "முன்னாடி ஒரு proposal எழுத 5 மணி நேரம் ஆகும். இப்போ 20 நிமிஷம்.",
+        "on_screen": "5 மணி நேரம் -> 20 நிமிஷம்",
+        "best_for": "Process videos. திரையில் உடனே படிக்கப்படும்.",
+        "trap": "யாரும் நம்பாத விகிதம்."
+      },
+      "tanglish": {
+        "example": "Munnadi oru proposal ezhudha 5 mani neram aagum. Ippo 20 nimisham.",
+        "on_screen": "5 MANI -> 20 NIMISHAM"
+      },
+      "match_ta": "(\\u0bae\\u0bc1\\u0ba9\\u0bcd\\u0ba9\\u0bbe\\u0b9f\\u0bbf|\\u0bae\\u0bc1\\u0ba8\\u0bcd\\u0ba8\\u0bbe\\u0b9f\\u0bbf|munnadi|before)\\s+[^.!?]{0,40}(\\u0ba8\\u0bbf\\u0bae\\u0bbf\\u0bb7\\u0bae\\u0bcd|\\u0ba8\\u0bbe\\u0bb3\\u0bcd|\\u0bae\\u0ba3\\u0bbf \\u0ba8\\u0bc7\\u0bb0\\u0bae\\u0bcd|hours?|days?)|\\u0b87\\u0baa\\u0bcd\\u0baa\\u0bcb\\s+(\\u0b85\\u0bb0\\u0bc8|\\u0b95\\u0bc1\\u0bb1\\u0bc8|only)|முன்னாடி[^.!?]*ஆகும்[^.!?]*இப்போ|ஆகும்[.\\s]+இப்போ",
+      "match_tanglish": "\\bmunnadi\\b[^.!?]{0,60}\\b(?:aagum|aagudhu|edukkum)\\b[.\\s]+(?:ippo|ipo)\\b|\\b(?:aagum|aagudhu)\\b[.\\s]+(?:ippo|ipo)\\b[^.!?]{0,20}\\b\\d"
+    },
+    {
+      "id": 6,
+      "name": "The Receipt",
+      "template": "I {did thing} for {N days}. Here are the actual numbers.",
+      "example": "I posted one reel a day for 60 days. Here is what it did to my DMs.",
+      "on_screen": "60 DAYS. REAL NUMBERS.",
+      "best_for": "Experiments. Pairs with a screen recording of the real dashboard, which is the whole value.",
+      "trap": "Not showing the screen. A numbers video with no screen recording is a numbers claim.",
+      "match": "\\bi\\s+\\w+(?:ed)?\\s+[^.!?]{0,30}\\bfor\\s+\\d+\\s+(?:days?|weeks?|months?|years?)\\b|\\bhere (?:are|is) (?:the|my)\\b[^.!?]*\\bnumbers\\b|\\bwe(?:'ll| will)? do \\$\\s?\\d",
+      "psychology": "loop",
+      "ta": {
+        "template": "{N நாட்கள்} {செயல்} பண்ணேன். உண்மை எண்கள் இதோ.",
+        "example": "60 நாள் ஒரு reel-அ post பண்ணேன். என் DMs-ல என்ன ஆச்சுன்னு பாருங்க.",
+        "on_screen": "60 நாள். உண்மை எண்கள்.",
+        "best_for": "Experiments. உண்மையான screen recording உடன் மட்டுமே.",
+        "trap": "திரை இல்லாத எண் வீடியோ என்பது வெறும் claim."
+      },
+      "tanglish": {
+        "example": "60 naal oru reel post pannen. En DMs la enna aachu nu paarunga.",
+        "on_screen": "60 NAAL. REAL NUMBERS"
+      },
+      "match_ta": "\\bfor\\s+\\d+\\s+(days?|nAL|naal)\\b|\\d+\\s+(\\u0ba8\\u0bbe\\u0bb3\\u0bcd|\\u0ba8\\u0bbe\\u0bb3\\u0b95\\u0bb3\\u0bcd)\\s+(\\u0baa\\u0ba3\\u0bcd\\u0ba3\\u0bbf\\u0ba9\\u0bbf|\\u0baa\\u0ba3\\u0bcd\\u0ba3\\u0bbf\\u0ba9\\u0bbf\\u0baf)\\b|\\u0b89\\u0ba3\\u0bcd\\u0bae\\u0bc8\\s+\\u0b8e\\u0ba3\\u0bcd\\u0b95\\u0bc1\\u0bb3\\u0bcd|\\d+\\s*நாள்[^.!?]{0,30}(?:பண்ணேன்|பண்ணுனேன்)",
+      "match_tanglish": "\\b\\d+\\s+(?:naal|days?)\\b[^.!?]{0,40}\\b(?:pannen|panninen)\\b[\\s\\S]{0,40}\\b(?:enna\\s+aachu|numbers?)\\b"
+    },
+    {
+      "id": 7,
+      "name": "Wrong Way, Right Way",
+      "template": "You are doing {thing} wrong, and it is not your fault. {The fix}.",
+      "example": "You are writing captions wrong, and it is not your fault. Instagram hides everything after line one.",
+      "on_screen": "YOUR CAPTIONS ARE CUT",
+      "best_for": "Teaching. The 'not your fault' half stops it reading as an insult, which is what kills this one.",
+      "trap": "Skipping the absolution. 'You are doing it wrong' on its own makes people leave rather than learn.",
+      "match": "\\b(?:big(?:gest)?|common|the) mistake\\b|\\bmistake (?:that|people|i)\\b|\\byou'?(?:re| are) doing\\b[^.!?]*\\bwrong\\b|\\bdoing (?:it|this) wrong\\b",
+      "psychology": "loss",
+      "ta": {
+        "template": "{விஷயத்தை} தப்பா பண்றீங்க — அது உங்க தப்பு இல்ல. {திருத்தம்}.",
+        "example": "நீங்க captions-அ தப்பா எழுதுறீங்க — அது உங்க தப்பு இல்ல. Instagram முதல் line-க்கு மேல எதையும் காட்டாது.",
+        "on_screen": "உங்க CAPTIONS வெட்டப்படுது",
+        "best_for": "Teaching. 'உங்க தப்பு இல்ல' இல்லாமல் இது insult ஆகி மக்கள் போய்விடுவாங்க.",
+        "trap": "அந்த absolution-ஐ தவிர்ப்பது."
+      },
+      "tanglish": {
+        "example": "Neenga captions ah thappa ezhudhureenga, adhu unga thappu illa. Instagram first line ku mela edhaiyum kaatadhu.",
+        "on_screen": "UNGA CAPTIONS CUT AAGUDHU"
+      },
+      "match_ta": "(\\u0ba4\\u0baa\\u0bcd\\u0baa\\u0bbe|\\u0ba4\\u0baa\\u0bcd\\u0baa\\u0bbe\\u0b95)\\s+\\u0baa\\u0ba3\\u0bcd\\u0bb1\\u0bc0\\u0b99\\u0bcd\\u0b95|you'?re doing\\b[^.!?]*wrong|wrong way|right way|உங்க\\s+தப்பு\\s+இல்ல|தப்பா\\s+(?:எழுதுறீங்க|பண்றீங்க|பண்ணுறீங்க)",
+      "match_tanglish": "\\bunga\\s+thappu\\s+illa\\b|\\bthappa\\s+(?:ezhudhureenga|pannureenga|pannreenga)\\b"
+    },
+    {
+      "id": 8,
+      "name": "Insider Leak",
+      "template": "I spent {N years} {inside the thing}. Here is what we never said out loud.",
+      "example": "I spent six years selling agency retainers. Here is what we never put in the proposal.",
+      "on_screen": "6 YEARS INSIDE",
+      "best_for": "Authority without a credential slide. Works only if the years are real.",
+      "trap": "Promising a secret and delivering the brochure. The comments are merciless about this one.",
+      "match": "\\bi (?:spent|worked|ran|was|have been)\\b[^.!?]*\\b\\d+\\s*\\+?\\s*years?\\b|\\bwe never (?:told|said|showed)\\b|\\bnobody (?:puts|tells you about)\\b|\\bi (?:sell|sold|run)\\b[^.!?]*\\$\\s?\\d",
+      "psychology": "curiosity",
+      "ta": {
+        "template": "{N வருஷம்} {உள்ளே இருந்ததை} செஞ்சேன். வெளியே சொல்லாதத இதோ.",
+        "example": "6 வருஷம் agency retainers வித்தேன். Proposal-ல நாங்க எப்பவும் போடாதத இதோ.",
+        "on_screen": "6 வருஷம் உள்ளே",
+        "best_for": "Authority. வருஷங்கள் உண்மையாக இருக்கணும்.",
+        "trap": "ரகசியம் சொல்லி brochure கொடுக்குறது."
+      },
+      "tanglish": {
+        "example": "6 varusham agency retainers vitten. Proposal la naanga eppavum podaadhadha ippo solren.",
+        "on_screen": "6 VARUSHAM ULLE"
+      },
+      "match_ta": "\\bi (?:spent|worked)\\b[^.!?]*\\d+\\s*(?:years?|\\u0bb5\\u0bb0\\u0bc1\\u0bb7\\u0bae\\u0bcd)|\\u0bb5\\u0bb0\\u0bc1\\u0bb7\\u0bae\\u0bcd\\s+\\u0b89\\u0bb3\\u0bcd\\u0bb3\\u0bc7|\\u0bb5\\u0bc6\\u0bb3\\u0bbf\\u0baf\\u0bc7\\s+\\u0b9a\\u0bca\\u0bb2\\u0bcd\\u0bb2\\u0bbe\\u0ba4|வருஷம்[^.!?]{0,50}(?:வித்தேன்|செஞ்சேன்|இருந்தேன்)",
+      "match_tanglish": "\\b\\d+\\s+varusham\\b[^.!?]*\\b(?:vitten|panninen|senjen|paathen)\\b"
+    },
+    {
+      "id": 9,
+      "name": "The Steal",
+      "template": "Steal this {artifact}. It took me {time} to get right.",
+      "example": "Steal this four-line follow-up. It took me two years and a lot of dead leads.",
+      "on_screen": "STEAL THIS",
+      "best_for": "Saves and sends, which are the two metrics that move reach the most.",
+      "trap": "The artifact not being on screen. If they cannot screenshot it, there is nothing to steal.",
+      "match": "^\\s*steal\\b|\\bsteal (?:this|these|my)\\b|^\\s*(?:here'?s|this is) (?:the|my) (?:exact|literal)\\b",
+      "psychology": "callout",
+      "ta": {
+        "template": "இத {artifact}-ஐ திருடுங்க. இது {நேரம்} பிடிச்சுது.",
+        "example": "இந்த நாலு line follow-up-ஐ திருடுங்க. இதுக்கு ரெண்டு வருஷம் ஆச்சு.",
+        "on_screen": "இத திருடுங்க",
+        "best_for": "Saves and sends. Screenshot எடுக்க முடியாமல் இருந்தா திருட ஒண்ணும் இல்ல.",
+        "trap": "Artifact திரையில் இல்லையென்றால் திருட ஒண்ணுமில்ல."
+      },
+      "tanglish": {
+        "example": "Indha 4 line follow-up ah thirudunga. Idhuku rendu varusham aachu.",
+        "on_screen": "THIRUDUNGA"
+      },
+      "match_ta": "^(\\u0ba4\\u0bbf\\u0bb0\\u0bc1\\u0b9f\\u0bc1\\u0b99\\u0bcd\\u0b95|steal this)|\\u0ba4\\u0bbf\\u0bb0\\u0bc1\\u0b9f\\u0bbf\\u0b95\\u0bcd\\u0b95\\u0bb2\\u0bbe\\u0bae\\u0bcd|திருடுங்க",
+      "match_tanglish": "\\b(?:thirudunga|thirudungal)\\b"
+    },
+    {
+      "id": 10,
+      "name": "If This, Then Watch",
+      "template": "If you {specific situation}, this {short time} fixes it.",
+      "example": "If your reels get views and no followers, the next 40 seconds fix it.",
+      "on_screen": "VIEWS BUT NO FOLLOWERS?",
+      "best_for": "Qualifying hard. Fewer people stay, and the ones who do are the ones who buy.",
+      "trap": "A situation so broad it qualifies nobody. 'If you want to grow' is not a situation.",
+      "match": "^\\s*if (?:you|i|we|your|my|they)\\b",
+      "psychology": "callout",
+      "ta": {
+        "template": "{குறிப்பிட்ட நிலைமை} உங்களுக்கு இருந்தா, அடுத்த {குறைந்த நேரம்} இத சரி பண்ணும்.",
+        "example": "Reels-க்கு views வருது, ஆனா followers வரலையா? அடுத்த 40 வினாடி இத சரி பண்ணும்.",
+        "on_screen": "VIEWS வருது, FOLLOWERS இல்ல?",
+        "best_for": "Qualifying hard. குறைவான பேர் தங்குவாங்க, ஆனா அவங்கதான் வாங்குறவங்க.",
+        "trap": "'grow பண்ணணும்னா' மாதிரி அனைவரையும் qualify செய்யும் நிலை."
+      },
+      "tanglish": {
+        "example": "Reels ku views varudhu, ana followers varalaya? Adutha 40 second idha sari pannum.",
+        "on_screen": "VIEWS IRUKU, FOLLOWERS ILLA?"
+      },
+      "match_ta": "^\\s*(\\u0b89\\u0b99\\u0bcd\\u0b95|if)\\s+[^.!?]{3,80}(\\u0b87\\u0bb0\\u0bc1\\u0ba8\\u0bcd\\u0ba4\\u0bbe\\u0bb2|\\u0b89\\u0ba3\\u0bcd\\u0b9f\\u0bbe\\u0bb2|\\.\\.\\.)\\s*|^\\s*if you\\b|வருது[^.!?]*வரலை",
+      "match_tanglish": "\\bvarudhu\\b[^.!?]*\\bvaral(?:aya|a|ai)\\b"
+    },
+    {
+      "id": 11,
+      "name": "Numbered With A Favourite",
+      "template": "{N} {things} that {outcome}. Number {k} is the one nobody uses.",
+      "example": "Five caption edits that double saves. Number four is the one nobody does.",
+      "on_screen": "5 EDITS. #4 IS THE ONE.",
+      "best_for": "Retention through the middle: naming a favourite gives people a reason to stay past three.",
+      "trap": "N above seven. Nobody believes you have nine good ones, and you do not.",
+      "match": "^\\s*(?:here are\\s+)?\\d+\\s+\\w+|\\bnumber \\d+\\b|\\b(?:three|four|five|seven|ten)\\s+\\w+\\s+(?:every|that|you)\\b",
+      "psychology": "curiosity",
+      "ta": {
+        "template": "{outcome} கொடுக்கற {N விஷயங்கள்}. #{k}-ஐ யாரும் பண்ண மாட்டாங்க.",
+        "example": "Saves-அ double பண்ற 5 caption edits. 4-வது edit-த்தான் யாரும் பண்ண மாட்டாங்க.",
+        "on_screen": "5 EDITS. #4 தான்.",
+        "best_for": "Retention. favourite-ஐ சொன்னா மூணாவது second-க்கு மேல தங்குவதுக்கு reason.",
+        "trap": "N ஏழுக்கு மேல."
+      },
+      "tanglish": {
+        "example": "Saves ah double pannra 5 caption edits. Naalavadhu edit dhan yaarum pannamaatanga.",
+        "on_screen": "5 EDITS. #4 DHAN"
+      },
+      "match_ta": "^(?:\\u0b87\\u0ba4\\u0bcb|\\u0b87\\u0ba4\\u0bbeவே)?\\s*\\d+\\s+|\\bnumber\\s+\\d+\\b|#\\d+\\s+(\\u0ba4\\u0bbe\\u0ba9\\u0bcd|\\u0b9a\\u0bbf\\u0b95\\u0bcd\\u0b95 \\u0b8e\\u0b9f\\u0bc1\\u0ba4\\u0bcd\\u0ba4\\u0bc1)|நாலாவது|மூணாவது|ரெண்டாவது|அஞ்சாவது|4-வது",
+      "match_tanglish": "\\b(?:naalavadhu|moonavadhu|rendavadhu|aindhavadhu)\\b"
+    },
+    {
+      "id": 12,
+      "name": "The Objection",
+      "template": "\"{Objection they actually say}.\" Fine. Here is the version that works anyway.",
+      "example": "\"I don't want to be on camera.\" Fine. Here is the faceless version that still sells.",
+      "on_screen": "\"I HATE BEING ON CAMERA\"",
+      "best_for": "Selling to the people who already said no once.",
+      "trap": "Inventing the objection. Pull it verbatim from a DM or a comment, including the bad grammar.",
+      "match": "^\\s*[\\\"“'][^\\\"”']{5,120}[\\\"”'][,.]?\\s*(?:fine|ok|okay|sure|right|here)",
+      "psychology": "interrupt",
+      "ta": {
+        "template": "\"{அவங்க உண்மையா சொல்ற எதிர்ப்பு}.\" சரி. இப்படியும் வேலை செய்யற version இதோ.",
+        "example": "\"கேமரா முன்னாடி வரவே பிடிக்காது.\" சரி. அப்படியும் வித்துற faceless version இதோ.",
+        "on_screen": "\"கேமரா பயமா?\"",
+        "best_for": "ஒரு தடவ 'no' சொன்னவங்ககிட்ட வித்தல்.",
+        "trap": "எதிர்ப்பை நீங்களே கண்டுபிடிக்காதீங்க — DM அல்லது comment-ல இருந்து verbatim எடுங்க."
+      },
+      "tanglish": {
+        "example": "\"Camera munnadi varave pidikaadhu.\" Sari. Appadiyum vikkura faceless version idho.",
+        "on_screen": "CAMERA PAYAMA?"
+      },
+      "match_ta": "^[\\\"“'][^\\\"”']{5,120}[\\\"”'][,.]?\\s*(\\u0b9a\\u0bb0\\u0bbf|fine|ok|okay|right|sure)|^[\\\"“'‘][^\\\"”'’]{3,80}[\\\"”'’]\\.?\\s*(?:சரி|fine)",
+      "match_tanglish": "^[\\\"“'‘][^\\\"”'’]{3,80}[\\\"”'’]\\.?\\s*(?:sari|fine)\\b"
+    },
+    {
+      "id": 13,
+      "name": "Before And After, On Screen",
+      "template": "{Show the old thing}. {Show the new thing}. {One sentence on the lever}.",
+      "example": "This was my profile in March. This is it now. I changed the name field, nothing else.",
+      "on_screen": "MARCH  /  NOW",
+      "best_for": "Anything visual. The cut between the two frames is the hook, the words are secondary.",
+      "trap": "Three levers. Name one thing that changed or the transformation stops being believable.",
+      "match": "\\b(?:this|that) was\\b[^.!?]*[.!?]\\s*(?:this|that) is\\b|\\bbefore\\b[^.!?]*\\bafter\\b|\\bi (?:look|looked) back at\\b",
+      "psychology": "interrupt",
+      "ta": {
+        "template": "{பழையதை காட்டுங்க}. {புதுசை காட்டுங்க}. {மாற்றிய ஒரே காரணம்}.",
+        "example": "இது மார்ச்சுல என் profile. இது இப்போ. Name field மட்டும் மாத்துனேன், வேற ஒண்ணும் இல்ல.",
+        "on_screen": "மார்ச் / இப்போ",
+        "best_for": "விஷுவல் எல்லாம். இரு frame-க்கு நடுவுள்ள cut-தான் hook.",
+        "trap": "மூணு காரணங்கள். ஒண்ணுதான் சொல்லணும்."
+      },
+      "tanglish": {
+        "example": "Idhu March la en profile. Idhu ippo. Name field mattum maathunen, vera onnum illa.",
+        "on_screen": "MARCH / IPPO"
+      },
+      "match_ta": "\\u0b87\\u0ba4\\u0bc1[^.!?]{0,20}(\\u0b85\\u0baa\\u0bcd\\u0baa\\u0bcb|\\u0b89\\u0ba3\\u0bcd\\u0b9f\\u0bbe\\u0b95)[^.!?]*[.!?]\\s*\\u0b87\\u0ba4\\u0bc1[^.!?]{0,20}(\\u0b87\\u0baa\\u0bcd\\u0baa\\u0bcb|\\u0b87\\u0baa\\u0bcd\\u0baa\\u0baf\\u0bbf\\u0bb0\\u0bc1\\u0b95\\u0bcd\\u0b95\\u0bc1)|before\\b[^.!?]*after\\b|இது\\s+\\S+\\s+என்\\s+(?:profile|page)[\\s\\S]{0,30}இது\\s+இப்போ",
+      "match_tanglish": "\\bidhu\\s+\\w+\\s+la\\s+en\\s+(?:profile|page|account)\\b[\\s\\S]{0,30}\\bidhu\\s+ippo\\b"
+    },
+    {
+      "id": 14,
+      "name": "The Callout",
+      "template": "{Specific group}, this is the one you have been ignoring.",
+      "example": "Photographers charging under $2,000: this is the pricing page you have been avoiding.",
+      "on_screen": "PHOTOGRAPHERS UNDER $2K",
+      "best_for": "Cutting a broad audience down to the one that converts. Send rate goes up because people tag each other.",
+      "trap": "A group so large it is not a callout. 'Entrepreneurs' is not a group.",
+      "match": "^\\s*(?:every|all|any)\\s+\\w+|^\\s*[a-z][\\w ]{2,28}(?:ers|ists|ors|ants)\\b\\s*[,:]|^\\s*for (?:viewers|people|anyone|those|everyone)\\b|^\\s*(?:attention|listen up)\\b",
+      "psychology": "callout",
+      "ta": {
+        "template": "{குறிப்பிட்ட குழு} — நீங்க ignore பண்றத இதுதான்.",
+        "example": "மாசம் ₹15,000-க்கு மேல செலவு பண்ற home bakers — இதுதான் நீங்க கவனிக்காதது.",
+        "on_screen": "BAKERS — கவனிங்க",
+        "best_for": "பரந்த பார்வையாளரை conversion பண்ற குழுவாக குறைக்கிறது.",
+        "trap": "'business owners' மாதிரி பெரிய குழு."
+      },
+      "tanglish": {
+        "example": "Maasam ₹15,000 ku mela selavu pannura home bakers, idhu dhan neenga kavanikkaadhadhu.",
+        "on_screen": "HOME BAKERS — PAARUNGA"
+      },
+      "match_ta": "^\\s*(?:every|all)\\s+\\w+|[\\w\\u0b80-\\u0bff ]{2,30}(\\u0baa\\u0bc7\\u0bb0\\u0bcd|\\u0b95\\u0bb3\\u0bcd|\\u0bb5\\u0bb0\\u0bc1\\u0bb5\\u0bbf\\u0bb0\\u0bbe|\\u0bb3\\u0bbf)\\s*[,:]|^\\s*(\\u0b95\\u0bb5\\u0ba9\\u0bbf|\\u0b95\\u0bb5\\u0ba9\\u0bbf\\u0b99\\u0bcd\\u0b95|\\u0b89\\u0b9f\\u0bcd\\u0b95\\u0bb0\\u0bcd\\u0b95|attention)\\b|(?:bakers?|students?|freelancers?|creators?|beginners?)[^.!?]{0,20}(?:இதுதான்|கவனி|பாருங்க|கேளுங்க)",
+      "match_tanglish": "\\b(?:bakers?|students?|freelancers?|creators?|beginners?|photographers?)\\b[^.!?]{0,40}\\b(?:idhu\\s+dhan|paarunga|kelunga)\\b"
+    },
+    {
+      "id": 15,
+      "name": "The Flop Record",
+      "template": "My first {N} {attempts} did nothing. Here is what changed on {N+1}.",
+      "example": "My first 47 reels averaged 300 views. Number 48 did 400,000. One thing was different.",
+      "on_screen": "47 FLOPS, THEN THIS",
+      "best_for": "People at the start, which is most of the audience. High comment rate.",
+      "trap": "Making the change sound like luck. If the answer is 'I got lucky', there is no video.",
+      "match": "\\bmy first\\s+\\d+\\b|\\bfirst\\s+\\d+\\s+(?:reels?|videos?|posts?|clients?|months?)\\b",
+      "psychology": "loop",
+      "ta": {
+        "template": "என் முதல் {N} {முயற்சிகள்} ஒண்ணும் பண்ணல. {N+1}-ல மாறினது என்னன்னு பாருங்க.",
+        "example": "என் முதல் 47 reels-க்கு சராசரி 300 views. 48-வதுக்கு 4 லட்சம். ஒண்ணுதான் வித்தியாசம்.",
+        "on_screen": "47 FLOP, அப்புறம் இது",
+        "best_for": "தொடங்குவோருக்கு. பெரும்பாலான பார்வையாளர்கள் இவங்கதான்.",
+        "trap": "மாற்றத்தை luck மாதிரி காட்டுவது."
+      },
+      "tanglish": {
+        "example": "En first 47 reels ku average 300 views. 48 vadhuku 4 lakh. Onne onnu dhan vithyasam.",
+        "on_screen": "47 FLOP, APPURAM IDHU"
+      },
+      "match_ta": "\\u0b8e\\u0ba9\\u0bcd\\s*\\u0bae\\u0bc1\\u0ba4\\u0bb2\\u0bcd\\s+\\d+|my first\\s+\\d+\\b|முதல்\\s+\\d+[^.!?]{0,40}\\d+-?வது",
+      "match_tanglish": "\\bfirst\\s+\\d+\\s+reels?\\b[^.!?]{0,60}\\bviews\\b[^.!?]*\\b\\d+\\s?(?:vadhu|vathu)\\b"
+    },
+    {
+      "id": 16,
+      "name": "The Verbatim Question",
+      "template": "\"{Question exactly as it was asked}\" - I get this every week.",
+      "example": "\"How do I post consistently without hating it?\" I get this one every week.",
+      "on_screen": "ASKED EVERY WEEK",
+      "best_for": "Search. A question typed the way people type it is what Instagram search is matching against.",
+      "trap": "Tidying the question up. The value is that it is in their words, typos and all.",
+      "match": "^\\s*[\\\"“']?(?:how|what|what'?s|why|when|where|who|which|can|should|do|does|did|is|are|have you|would you)\\b[^?]{3,110}\\?",
+      "psychology": "callout",
+      "ta": {
+        "template": "\"{சரியா கேக்கப்பட்ட கேள்வி}\" — இது ஒவ்வொரு வாரமும் வரும்.",
+        "example": "\"Daily post பண்ணணும், ஆனா ரொம்ப bore அடிக்குது, என்ன பண்றது?\" இது ஒவ்வொரு வாரமும் என்கிட்ட வரும்.",
+        "on_screen": "ஒவ்வொரு வாரமும் இந்த கேள்வி",
+        "best_for": "Search. மக்கள் type பண்ற மாதிரி எழுதப்பட்ட கேள்வியே Instagram search match பண்ணும்.",
+        "trap": "கேள்வியை நேர்த்தி செய்வது. தப்புகள் உட்பட அவங்க சொற்களிலேயே இருக்கணும்."
+      },
+      "tanglish": {
+        "example": "\"Daily post pannanum, ana romba bore adikkudhu, enna pannalam?\" Idhu ovvoru vaaramum en kitta varum.",
+        "on_screen": "VAARAM VAARAM IDHE KELVI"
+      },
+      "match_ta": "^[\\\"“']?(?:how|what|why|when|where|who|can|should|do|does|is|are)\\b[^?]{3,110}\\?|^(?:\\u0b8e\\u0baa\\u0bcd\\u0baa\\u0b9f\\u0bbf|\\u0b8e\\u0b99\\u0bcd\\u0b95|\\u0b8e\\u0ba9\\u0bcd\\u0ba9|\\u0b8e\\u0baa\\u0bcd\\u0baa)\\u0b9f\\u0bbf[^.!?]{3,110}\\?|^[\\\"“'‘].{5,120}[\\\"”'’]\\s*[,.—-]?\\s*இது\\s+(?:ஒவ்வொரு|என்கிட்ட)",
+      "match_tanglish": "^[\\\"“'‘].{5,120}[\\\"”'’]\\s*[,.]?\\s*idhu\\b[^.!?]*\\b(?:vaaram\\w*|week)\\b"
+    },
+    {
+      "id": 17,
+      "name": "Head To Head",
+      "template": "{A} versus {B}. I ran both for {time} and one of them was not close.",
+      "example": "Carousels versus reels. I ran both for 90 days and it was not close.",
+      "on_screen": "CAROUSELS vs REELS",
+      "best_for": "Comments. People arrive already holding an opinion, which is the point.",
+      "trap": "Refusing to pick. A comparison with a diplomatic ending is a video with no ending.",
+      "match": "\\b(?:vs\\.?|versus)\\b|\\bdifferences? between\\b|\\b(?:a|the) or (?:b|the)\\b",
+      "psychology": "loop",
+      "ta": {
+        "template": "{A} vs {B}. ரெண்டையும் {நேரம்} ஓட்டிப் பாத்தேன். வித்தியாசம் ரொம்ப பெருசு.",
+        "example": "Carousels vs Reels. ரெண்டையும் 90 நாள் ஓட்டிப் பாத்தேன். வித்தியாசம் ரொம்ப பெருசு.",
+        "on_screen": "CAROUSELS vs REELS",
+        "best_for": "Comments. மக்கள் opinion-ஓட வருவாங்க.",
+        "trap": "பக்கச்சார்பாக இல்லாம ஒத்துக்கிற வீடியோ — முடிவே இல்லாத வீடியோ."
+      },
+      "tanglish": {
+        "example": "Carousels vs Reels. Rendaiyum 90 naal ottipaathen. Gap romba periya gap.",
+        "on_screen": "CAROUSELS vs REELS"
+      },
+      "match_ta": "\\b(?:vs\\.?|versus)\\b|\\u0b8e\\u0ba4\\u0bbf\\u0bb0\\u0bc7\\u0b95\\u0bc1\\u0bb1\\u0bbf|\\u0bb5\\u0bbf\\u0ba4\\u0bcd\\u0ba4\\u0bbf\\u0baf\\u0bbe\\u0b9a\\u0bae\\u0bbe\\u0b95|\\bvs\\.?\\b|ஓட்டிப்\\s+பாத்தேன்",
+      "match_tanglish": "\\bvs\\.?\\b|\\b(?:ottipaathen|ottinen)\\b"
+    },
+    {
+      "id": 18,
+      "name": "Cold Open Demo",
+      "template": "{Start mid-action, already doing the thing.} Watch what this does.",
+      "example": "Watch what happens when I paste a competitor's caption into this.",
+      "on_screen": "WATCH THIS",
+      "best_for": "Screen recordings and anything with a visible result. No setup at all, the hand is already moving.",
+      "trap": "A result that takes twelve seconds to arrive. If the payoff is slow, cut to it and show the wait afterwards.",
+      "match": "^\\s*watch (?:what|this|me)\\b|^\\s*(?:let me|lemme) show you\\b|^\\s*repeat after me\\b",
+      "psychology": "interrupt",
+      "ta": {
+        "template": "{நடுவில இருந்து தொடங்குங்க, ஏற்கனவே செஞ்சிகிட்டு}. இது என்ன பண்ணும்னு பாருங்க.",
+        "example": "ஒரு competitor-ஓட caption-அ இதுக்குள்ள paste பண்ணுனா என்ன ஆகும்னு பாருங்க.",
+        "on_screen": "இத பாருங்க",
+        "best_for": "Screen recordings. கை ஏற்கனவே நகருது, setup இல்ல.",
+        "trap": "12 second-ல வர்ற result. payoff மெதுவானா முதல்ல அத காட்டுங்க."
+      },
+      "tanglish": {
+        "example": "Oru competitor oda caption ah idhukulla paste pannina enna aagum nu paarunga.",
+        "on_screen": "IDHA PAARUNGA"
+      },
+      "match_ta": "^(\\u0baa\\u0bbe\\u0bb0\\u0bc1\\u0b99\\u0bcd\\u0b95|watch (?:what|this|me)|\\u0b87\\u0ba4\\u0bc1\\s+\\u0b8e\\u0ba9\\u0bcd\\u0ba9\\s+\\u0baa\\u0ba3\\u0bcd\\u0ba3\\u0bc1\\u0bae\\u0bcd\\u0ba8\\u0bc1\\u0baa\\u0bcd?)|paste\\s+பண்ணின?ா|paste\\s+பண்ணுனா|என்ன\\s+ஆகும்னு\\s+பாருங்க",
+      "match_tanglish": "\\bpaste\\s+pannina\\b|\\benna\\s+(?:aagum|nadakkum)\\s+nu\\s+paarunga\\b"
+    },
+    {
+      "id": 19,
+      "name": "The Deadline",
+      "template": "{Thing} changes on {date}. Do {action} before then.",
+      "example": "Your top nine grid crops change the second you post a reel. Fix the covers first.",
+      "on_screen": "BEFORE YOU POST AGAIN",
+      "best_for": "Urgency that is real. Platform changes, seasonal windows, policy updates.",
+      "trap": "Manufactured urgency. One fake deadline and every future one is discounted.",
+      "match": "\\bbefore (?:you|it|they|the)\\b[^.!?]*\\b(?:change|changes|end|ends|close|closes|expires|goes)\\b|\\bchanges on\\b|\\bby 20\\d\\d\\b",
+      "psychology": "loss",
+      "ta": {
+        "template": "{விஷயம்} {தேதி}-ல மாறும். அதுக்கு முன் {செயல்} பண்ணுங்க.",
+        "example": "ஒரு reel போட்ட உடனே உங்க top nine grid மாறிடும். அதுக்கு முன்னாடி covers-அ சரி பண்ணுங்க.",
+        "on_screen": "அடுத்த post-க்கு முன்",
+        "best_for": "உண்மையான அவசரம்.",
+        "trap": "பொய் deadline. ஒண்ணு போதும், அடுத்ததெல்லாம் discount ஆகும்."
+      },
+      "tanglish": {
+        "example": "Oru reel potta udane unga top nine grid maaridum. Adhuku munnadi covers ah sari pannunga.",
+        "on_screen": "ADUTHA POST KU MUNNADI"
+      },
+      "match_ta": "\\u0bae\\u0bc1\\u0ba9\\u0bcd|\\u0b85\\u0ba4\\u0bb1\\u0bcd\\u0b95\\u0bc1\\s+\\u0bae\\u0bc1\\u0ba9\\u0bcd|before\\b[^.!?]*(?:change|end|close|expire)|மாறிடும்",
+      "match_tanglish": "\\bmaaridum\\b"
+    },
+    {
+      "id": 20,
+      "name": "Permission",
+      "template": "You do not need {the thing everyone says you need}.",
+      "example": "You do not need a niche. You need one person you can name.",
+      "on_screen": "YOU DON'T NEED A NICHE",
+      "best_for": "Relief. Very high save rate, because it removes a blocker rather than adding a task.",
+      "trap": "Removing the blocker and putting nothing in its place. The second half is the whole video.",
+      "match": "\\byou (?:do not|don'?t|dont) need\\b|\\bstop (?:trying to|worrying about)\\b",
+      "psychology": "interrupt",
+      "ta": {
+        "template": "உங்களுக்கு {எல்லாரும் சொல்றது} தேவையில்ல.",
+        "example": "உங்களுக்கு niche தேவையில்ல. ஒரே ஒரு person-ஐ name பண்ண முடிஞ்சா போதும்.",
+        "on_screen": "NICHE வேணாம்",
+        "best_for": "Relief. Blocker-ஐ நீக்குறதால save rate அதிகம்.",
+        "trap": "blocker-ஐ மட்டும் நீக்கி அதுக்கு பதிலா ஒண்ணும் வைக்காம இருப்பது."
+      },
+      "tanglish": {
+        "example": "Unga ku niche thevai illa. Per sollakoodiya oru aal irundha podhum.",
+        "on_screen": "NICHE VENAAM"
+      },
+      "match_ta": "(\\u0ba4\\u0bc7\\u0bb5\\u0bc8\\u0baf\\u0bbf\\u0bb2\\u0bcd\\u0bb2|\\u0bb5\\u0bc7\\u0ba3\\u0bbe\\u0bae\\u0bcd|no need|don'?t need|\\u0ba8\\u0bbf\\u0bb1\\u0bc1\\u0ba4\\u0bcd\\u0ba4\\u0bc1\\u0b99\\u0bcd\\u0b95\\s+\\u0b95\\u0bb5\\u0bb2\\u0bc8)|தேவையில்ல|வேணாம்",
+      "match_tanglish": "\\bthevai\\s*illa\\b|\\bvenaam\\b"
+    },
+    {
+      "id": 21,
+      "name": "Mid-Sentence Start",
+      "template": "{...and that is when {the turn}.}",
+      "example": "...and that is when the client asked for the money back. Three days after approving it.",
+      "on_screen": "HE ASKED FOR A REFUND",
+      "best_for": "Stories. Starting mid-scene makes the viewer feel they arrived late, which is a reason to stay.",
+      "trap": "Never going back to fill in the gap. Deliver the setup by second eight or it reads as a mistake.",
+      "match": "^\\s*(?:\\.\\.\\.|…)|^\\s*(?:and (?:that'?s|that is|then) when|so (?:he|she|they) (?:said|asked))\\b|^\\s*(?:uh|um)\\b",
+      "psychology": "loop",
+      "ta": {
+        "template": "{...அப்போ தான் {திருப்பம்}.}",
+        "example": "...அப்போ தான் client பணத்த திருப்ப கேட்டாரு. Approve பண்ணி மூணு நாள் கழிச்சு.",
+        "on_screen": "PAYBACK கேட்டாரு",
+        "best_for": "கதைகள். நடுவில இருந்து தொடங்குவது late-ஆ வந்த மாதிரி feel கொடுக்கும்.",
+        "trap": "setup-ஐ எப்போவும் காட்டாம விடுவது. எட்டாவது second-க்குள்ள கொடுங்க."
+      },
+      "tanglish": {
+        "example": "...Appo dhan client panatha thirumba kettaaru. Approve pannina moonu naal kazhichu.",
+        "on_screen": "REFUND KETTAARU"
+      },
+      "match_ta": "^\\s*(?:\\.\\.\\.|…)\\s*|^\\s*(?:\\u0b85\\u0baa\\u0bcd\\u0baa\\u0bcb \\u0ba4\\u0bbe\\u0ba9\\u0bcd|and (?:that'?s|that is|then) when)\\b|^\\s*(?:\\.{2,}|…)\\s*அப்போ\\s*தான்",
+      "match_tanglish": "^\\s*(?:\\.{2,}|…)\\s*appo\\s+(?:dhan|than)\\b"
+    },
+    {
+      "id": 22,
+      "name": "Contrarian Flip",
+      "template": "{Well-known saying, inverted.}",
+      "example": "Nice guys finish first.",
+      "on_screen": "NICE GUYS FINISH FIRST",
+      "best_for": "Comments. The viewer has to stop and check whether they misheard you.",
+      "trap": "Flipping a saying nobody says. The original has to be a reflex, or the inversion is just a sentence.",
+      "match": "^\\s*[A-Za-z][\\w' ]{2,34}\\b(?:finish|finishes|win|wins|lose|loses|beats?|is|are)\\s+(?:first|last|dead|wrong|right|better|overrated|underrated)\\b",
+      "psychology": "interrupt",
+      "ta": {
+        "template": "\"{எல்லாரும் சொல்ற பழமொழி}\"ன்னு சொல்லுவாங்க. {தலைகீழ் உண்மை}.",
+        "example": "\"முயற்சி திருவினை ஆக்கும்\"ன்னு சொல்லுவாங்க. தப்பான முயற்சி? தோல்வியைத்தான் ஆக்கும்.",
+        "on_screen": "முயற்சி மட்டும் போதாது",
+        "best_for": "Comments. பார்வையாளர் misheard-ஆன்னு check பண்ண நிக்கணும்.",
+        "trap": "யாரும் சொல்லாத பழமொழியை திருப்புவது."
+      },
+      "tanglish": {
+        "example": "\"Muyarchi thiruvinai aakkum\" nu solluvaanga. Thappaana muyarchi? Thozhviya dhan aakkum.",
+        "on_screen": "MUYARCHI MATTUM PODHAADHU"
+      },
+      "match_ta": "^[\\u0b80-\\u0bffa-z][^.!?]{2,40}\\s*(\\u0bb5\\u0bc0\\u0ba3\\u0bbe\\u0bae\\u0bcd|\\u0bb5\\u0bc0\\u0ba3\\u0bcd|\\u0bb5\\u0bc0\\u0ba3\\u0bcd\\u0b9f\\u0ba4\\u0bc1|overrated|underrated|finish(?:es)? first|win(?:s)?|lose(?:s)?)|ன்னு\\s+சொல்லுவாங்க",
+      "match_tanglish": "\\bnu\\s+(?:solluvaanga|solvaanga)\\b"
+    },
+    {
+      "id": 23,
+      "name": "The Statistic",
+      "template": "{N}% of {group} {surprising fact}.",
+      "example": "33% of high school graduates never read another book.",
+      "on_screen": "33% NEVER READ AGAIN",
+      "best_for": "Sends. A number a person can repeat at dinner gets sent to somebody.",
+      "trap": "A statistic you cannot source. Say where it came from in the video or do not use it.",
+      "match": "^\\s*\\d[\\d,.]*\\s?%|\\b\\d[\\d,.]*\\s?%\\s+of\\b",
+      "psychology": "curiosity",
+      "ta": {
+        "template": "{குழுவில் N%} {ஆச்சரியமான உண்மை}.",
+        "example": "33% பேர் school முடிஞ்சதும் இன்னொரு book-ஐயே படிக்க மாட்டாங்க.",
+        "on_screen": "33% மறுபடியும் படிக்க மாட்டாங்க",
+        "best_for": "Sends. சாப்பாட்டு மேஜையில சொல்லக்கூடிய எண் அனுப்பப்படும்.",
+        "trap": "source சொல்ல முடியாத statistic. சொல்லுங்க இல்ல வேண்டாம்."
+      },
+      "tanglish": {
+        "example": "33% peru school mudinja aprom innoru book ah kooda padikka maattanga.",
+        "on_screen": "33% MARUBADI PADIKKA MAATTANGA"
+      },
+      "match_ta": "^\\s*\\d[\\d,.]*\\s?%|\\u0b9a\\u0ba4\\u0bb5\\u0bc0\\u0ba4\\u0bae\\u0bcd[^.!?]{0,30}%|^\\s*\\d{1,3}\\s?%\\s+(?:பேர்|பேரு)",
+      "match_tanglish": "^\\s*\\d{1,3}\\s?%\\s+(?:peru|per)\\b"
+    },
+    {
+      "id": 24,
+      "name": "The Reveal",
+      "template": "This is the new {thing}.",
+      "example": "This is the new Sony point and shoot, and it fixes the one thing I hated.",
+      "on_screen": "THE NEW ONE",
+      "best_for": "Anything physical or visual. The object is the hook and the words are captions on it.",
+      "trap": "Holding the thing up without saying what it changes. A reveal with no stake is an advert.",
+      "match": "^\\s*(?:so,?\\s+)?(?:this|these|here) (?:is|are)\\s+(?:the\\s+)?(?:new|my new)\\b|^\\s*(?:so,?\\s+)?this (?:new|tiny|little)\\b|^\\s*this \\w+ has (?:the|a)\\b",
+      "psychology": "curiosity",
+      "ta": {
+        "template": "இது புது {விஷயம்}.",
+        "example": "இது புது Sony point and shoot. எனக்கு பிடிக்காத ஒண்ணை fix பண்ணுது.",
+        "on_screen": "புதுசு",
+        "best_for": "உடமை/விஷுவல். object தான் hook, words அதோட caption.",
+        "trap": "object-அ காட்டி என்ன மாறுதுன்னு சொல்லாம இருப்பது."
+      },
+      "tanglish": {
+        "example": "Idhu pudhu Sony point and shoot. Enakku pidikaadha oru vishayatha fix pannudhu.",
+        "on_screen": "PUDHUSU"
+      },
+      "match_ta": "^\\s*(?:\\u0b87\\u0ba4\\u0bc1\\s+)?\\u0baa\\u0bc1\\u0ba4\\u0bc1\\s+|^\\s*(?:so,?\\s+)?this (?:is|are)\\s+the new\\b|இது\\s+புது",
+      "match_tanglish": "\\bidhu\\s+(?:pudhu|puthu|pudhusu)\\b"
+    },
+    {
+      "id": 25,
+      "name": "Someone Else's Result",
+      "template": "There was one {person} who {outcome} in {time}.",
+      "example": "There was one creator who grew a million subscribers in a single month.",
+      "on_screen": "1M SUBS IN ONE MONTH",
+      "best_for": "Proof when the user does not have their own number yet. Third-person is allowed if it is true.",
+      "trap": "No name and no link. An anonymous miracle is a rumour.",
+      "match": "\\bthere (?:was|is) (?:one|a|this)\\b|\\b(?:one|a) (?:guy|girl|creator|student|founder|kid|client|friend) (?:i know |who |that )(?:\\w+ed|grew|made|built|went|took|got|hit)\\b|\\bwe had a new\\b",
+      "psychology": "loop",
+      "ta": {
+        "template": "{ஒரு person} {குறுகிய நேரத்துல} {பெரிய outcome} பண்ணாரு.",
+        "example": "ஒரு creator ஒரே மாசத்துல 10 லட்சம் subscribers சேர்த்தாரு.",
+        "on_screen": "1 மாசம், 10 லட்சம் SUBS",
+        "best_for": "உங்க சொந்த எண் இல்லையென்றால் third-person proof. உண்மையா இருக்கணும்.",
+        "trap": "பேரோ link-ஓ இல்லாத miracle-ஆனா அது வதந்தி."
+      },
+      "tanglish": {
+        "example": "Oru creator oru maasathula 10 lakh subscribers sernthaaru.",
+        "on_screen": "1 MAASAM, 10 LAKH SUBS"
+      },
+      "match_ta": "\\u0b92\\u0bb0\\u0bc1\\s+(\\u0baa\\u0bc6\\u0bb0\\u0bbf\\u0baf\\u0ba9\\u0bcd|\\u0b95\\u0bbf\\u0bb4\\u0bc6\\u0bb0\\u0bbf|\\u0b95\\u0bbf\\u0bb3\\u0bbf\\u0bb5\\u0bc1)|\\u0b95\\u0bbf\\u0bb4\\u0bc6\\u0bb0\\u0bbf\\s+[^.!?]{0,30}(\\u0bb5\\u0bb0\\u0bc1\\u0bb7\\u0bae\\u0bcd|\\u0bae\\u0bbe\\u0ba4\\u0bae\\u0bcd|\\u0ba8\\u0bbe\\u0bb3\\u0bcd)|\\bthere was (?:one|a) \\w+ who\\b|ஒரு\\s+(?:creator|person|ஆள்)[^.!?]{0,60}(?:சேர்த்தாரு|வாங்குனாரு|போட்டாரு)",
+      "match_tanglish": "\\boru\\s+(?:creator|aal|person)\\b[^.!?]{0,80}\\b(?:sernthaar\\w*|serthaar\\w*|vaangun\\w*)\\b"
+    },
+    {
+      "id": 26,
+      "name": "The Superlative",
+      "template": "The {fastest / biggest / only} {thing} is {the answer}.",
+      "example": "The fastest way to get confident is to build evidence you cannot argue with.",
+      "on_screen": "THE FASTEST WAY",
+      "best_for": "One-claim videos with no story attached. It is the most common shape in the wild and the easiest to write badly.",
+      "trap": "A superlative with a soft answer. If the second half is 'consistency', you have said nothing and the comments will tell you.",
+      "match": "^\\s*(?:the\\s+)?(?:fastest|quickest|best|worst|biggest|greatest|easiest|hardest|only|number one|#1|most important)\\s+\\w+|\\bthe (?:fastest|best|worst|biggest|greatest|only) way to\\b",
+      "psychology": "curiosity",
+      "ta": {
+        "template": "{fastest/biggest/only} வழி {பதில்} தான்.",
+        "example": "Confidence வரணும்னா fastest வழி இதுதான்: நீங்க argue பண்ண முடியாத evidence-ஐ build பண்றது.",
+        "on_screen": "FASTEST வழி",
+        "best_for": "கதை இல்லாத ஒரே-claim வீடியோக்கள்.",
+        "trap": "பதில 'consistency'-ஆ இருந்தா ஒண்ணும் சொல்லல."
+      },
+      "tanglish": {
+        "example": "Confident aaganum na fastest vazhi idhu dhan: neenga argue panna mudiyaadha evidence ah build pannunga.",
+        "on_screen": "FASTEST VAZHI"
+      },
+      "match_ta": "^\\s*(?:the\\s+)?(?:fastest|best|worst|biggest|easiest|only)\\s+\\w+|\\u0b85\\u0ba4\\u0bbf(?:\\u0bb5\\u0bc7\\u0b95|\\u0baa\\u0bc6\\u0bb0\\u0bbf\\u0baf)|\\u0b8e\\u0bb3\\u0bbf\\u0ba4\\u0bbe\\u0ba9\\b|fastest\\s+வழி|அதிவேக\\s+வழி",
+      "match_tanglish": "\\b(?:fastest|biggest|only)\\s+(?:vazhi|way)\\b"
+    }
+  ],
+  "classify_order": [
+    1,
+    23,
+    5,
+    4,
+    3,
+    15,
+    20,
+    7,
+    9,
+    26,
+    25,
+    24,
+    18,
+    17,
+    8,
+    6,
+    16,
+    12,
+    10,
+    2,
+    13,
+    19,
+    21,
+    22,
+    11,
+    14
+  ],
+  "psychology": {
+    "note": "Every formula above sits on one of five psychology frameworks. The formula is the sentence shape, the framework is why it stops a thumb. Source: 'The 4 Hooks' by @sreevignesh05. The ~1.3 second decision window in that guide comes from industry and creator retention reports, not academic studies.",
+    "curiosity": {
+      "name": "Curiosity Gap",
+      "basis": "Information gap theory, Loewenstein 1994",
+      "what": "Open a gap between what they know and what they want to know. Tease the answer, do not give it yet."
+    },
+    "loop": {
+      "name": "Open Loop",
+      "basis": "Zeigarnik effect, Bluma Zeigarnik, 1920s",
+      "what": "Start a story or promise at the front and close it only at the end."
+    },
+    "loss": {
+      "name": "Loss Aversion",
+      "basis": "Prospect theory, Kahneman and Tversky 1979",
+      "what": "Frame it around a mistake to avoid or something they might lose. Losing is commonly put at about twice as strong as gaining the same thing."
+    },
+    "callout": {
+      "name": "Direct Callout",
+      "basis": "Self-reference effect, Rogers, Kuiper and Kirker 1977",
+      "what": "Speak straight to 'you' and name the exact person who should be watching."
+    },
+    "interrupt": {
+      "name": "Pattern Interrupt",
+      "basis": "Orienting response, Sokolov 1963, and expectancy violation, Schultz",
+      "what": "Open on something unexpected or contrarian that breaks the scrolling habit."
+    }
+  },
+  "rules_ta": [
+    "Write the spoken line and the on-screen line separately. On screen is the shorter, blunter one, six words or fewer.",
+    "No setup. The video starts at the sentence you would normally reach at second six. வணக்கம் belongs nowhere near second zero.",
+    "Say the number in Tamil words. ஆயிரம் ரூபா, ரெண்டு வருஷம், அரை மணி நேரம் — spoken numbers are concrete.",
+    "The first frame is a hook too. No static talking head at 0:00.",
+    "If the hook would work for any Tamil creator in your niche, it is not yours. Put the thing only you can say in it.",
+    "A hook promises something. Deliver it before the halfway mark."
+  ],
+  "note_i18n": "Each formula carries three renderings. English fields are the original. 'ta' is Tamil script (templates, examples, on-screen cards, advice) merged from a second Tamil adaptation and corrected: spoken numerals, a seconds/minutes error in #10, and the garbled #16, #17, #22, #25. 'tanglish' is spoken Tanglish in the pack's house spelling. 'match', 'match_ta' and 'match_tanglish' are OR-ed by swipe.py. All Tamil text is unverified by a native speaker: read each line aloud before shooting. #23 is a template with a placeholder statistic. Never publish a statistic without a source from /ig-research."
+}

@@ -1,0 +1,28 @@
+{
+  "name": "instagram-agent",
+  "description": "Sixteen Claude skills that run an Instagram account, set up for South Indian Tamil creators: topic finder from real Reddit and Quora problems, primary-source research, a storytelling check (Change, Shape, Spine, Show), Reels in spoken Tamil and Tanglish off 26 hook formulas with five psychology frameworks, scored hooks and timed beat sheets, a niche research skill, captions linted against the feed truncation, carousels, stories, profile score, weekly plan with the Tamil calendar, comments, replies, DMs, repurposing, audits, and a humanizer that strips the AI fingerprint and bookish Tamil.",
+  "version": "1.3.0-tamil",
+  "author": {
+    "name": "Jake Schincariol",
+    "url": "https://opusjake.ai"
+  },
+  "homepage": "https://github.com/Jakeschincariol/instagram-agent-skill",
+  "repository": "https://github.com/Jakeschincariol/instagram-agent-skill",
+  "license": "MIT",
+  "keywords": [
+    "content",
+    "hooks",
+    "humanizer",
+    "instagram",
+    "marketing",
+    "reels",
+    "research",
+    "social",
+    "south-india",
+    "storytelling",
+    "tamil",
+    "tanglish",
+    "topic-research",
+    "writing"
+  ]
+}
